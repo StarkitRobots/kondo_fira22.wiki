@@ -10,3 +10,6 @@ Welcome to the kondo_fira22 wiki!
 # Удаленная подключение по айпишнику
 username: pi  
 password: raspberry
+# ТАСКИ
+1) поставить драйвер камеры
+2) разобраться в конфигах I2C
