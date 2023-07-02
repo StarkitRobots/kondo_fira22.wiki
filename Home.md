@@ -7,5 +7,5 @@ Welcome to the kondo_fira22 wiki!
 Базовый класс - Competition. Классы наследники - название конкретных соревнований.
 Запуск всех соревнований через strategy.py
 # Удаленная подключение по айпишнику
-username: pi
+username: pi\n
 password: raspberry
